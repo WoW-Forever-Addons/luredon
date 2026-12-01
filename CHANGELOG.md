@@ -1,5 +1,9 @@
 # Changes
 
+## 1.9.1
+
+- **Fish lists:** a zone of WoW Forever now has its own list of what you catch there, from our players' catches.
+
 ## 1.9.0
 
 - **Light beam on the bobber:** a soft golden beam stands on your bobber while the line is out, so you find it at once. On by default, option "Light beam on the bobber". New files: restart the game once after updating.

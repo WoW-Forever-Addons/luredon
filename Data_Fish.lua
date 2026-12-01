@@ -11,7 +11,7 @@
 -- schools (pools) and parts of a zone with their own fish are in ns.ZONE_FISH_SPOTS at the end;
 -- recorded catches may include pool catches.
 local _, ns = ...
-ns.ZONE_FISH_DATE = "2026-11-17"
+ns.ZONE_FISH_DATE = "2026-12-01"
 ns.ZONE_FISH = {
   [1411] = { { 6303, 98.0, "f" }, { 6356, 2.0, "c" } },
   [1412] = { { 6291, 59.4, "f" }, { 6289, 40.4, "f" }, { 6643, 0.2, "c" } },
@@ -37,13 +37,14 @@ ns.ZONE_FISH = {
   [1457] = { { 6289, 50.8, "f" }, { 6308, 30.5, "f" }, { 6291, 18.3, "f" }, { 6645, 0.3, "c" } },
   [1458] = { { 6289, 48.3, "f" }, { 6299, 18.1, "f" }, { 6308, 18.1, "f" }, { 6291, 15.1, "f" }, { 6645, 0.4, "c" } },
   [2521] = { { 6291, 53.6, "f" }, { 6289, 46.4, "f" } },  -- Zephras Isle: own catches 2026-10-09 (70 catches in 75 casts)
+  [2548] = { { 6362, 24.0, "f" }, { 13422, 20.0, "f" }, { 4304, 16.0, "f" }, { 4603, 12.0, "f" }, { 6358, 8.0, "f" }, { 8170, 8.0, "f" }, { 21228, 8.0, "c" }, { 6359, 4.0, "f" } },  -- recorded catches, 25 (own 10, shared 15 from 1 reporter), 2026-12-01
 }
 -- (2026-10-09) Lists above that come from own or shared catches, not CMaNGOS (the addon says so).
-ns.ZONE_FISH_OWN = { [2521] = true }
+ns.ZONE_FISH_OWN = { [2521] = true, [2548] = true }
 -- Zones above level 30 (Forever has not opened them yet): the same CMaNGOS data. Used only where
 -- ns.ZONE_FISH has no list, and shown as "classic data, not confirmed for Forever" until a catch
 -- confirms it.
-ns.ZONE_FISH_CLASSIC_DATE = "2026-11-17"
+ns.ZONE_FISH_CLASSIC_DATE = "2026-12-01"
 ns.ZONE_FISH_CLASSIC = {
   [1416] = { { 8365, 59.2, "f" }, { 6308, 40.5, "f" }, { 8366, 0.3, "c" } },
   [1417] = { { 8365, 59.2, "f" }, { 6308, 40.5, "f" }, { 8366, 0.3, "c" } },
@@ -52,7 +53,7 @@ ns.ZONE_FISH_CLASSIC = {
   [1425] = { { 13758, 35.9, "f" }, { 13759, 18.2, "f" }, { 13760, 18.2, "f" }, { 6358, 10.1, "f" }, { 8365, 10.1, "f" }, { 13757, 7.1, "f" }, { 13881, 0.3, "c" } },
   [1428] = { { 13889, 30.8, "f" }, { 13759, 17.2, "f" }, { 13760, 17.2, "f" }, { 13890, 17.2, "f" }, { 13757, 12.1, "f" }, { 13758, 5.1, "f" }, { 13891, 0.4, "c" } },
   [1430] = { { 13757, 100.0, "f" } },
-  [1434] = { { 8365, 59.2, "f" }, { 6308, 40.5, "f" }, { 8366, 0.3, "c" } },
+  [1434] = { { 6362, 45.0, "f" }, { 13422, 15.0, "f" }, { 4603, 10.0, "f" }, { 8365, 5.9, "f" }, { 4234, 5.0, "f" }, { 6358, 5.0, "f" }, { 6359, 5.0, "f" }, { 8170, 5.0, "f" }, { 6308, 4.0, "f" }, { 8366, 0.1, "c" } },  -- CMaNGOS + recorded 4234, 4603, 6358, 6359, 6362, 8170, 13422 (39 catches: own 27, shared 12 from 1 reporter)
   [1435] = { { 8365, 59.2, "f" }, { 6308, 40.5, "f" }, { 8366, 0.3, "c" } },
   [1441] = { { 8365, 59.2, "f" }, { 6308, 40.5, "f" }, { 8366, 0.3, "c" } },
   [1443] = { { 8365, 59.2, "f" }, { 6308, 40.5, "f" }, { 8366, 0.3, "c" } },
@@ -80,7 +81,7 @@ ns.ZONE_FISH_SPOTS = {
   [1423] = { { 21228, 100.0, "c", 0 } },
   [1424] = { { 21113, 100.0, "c", 0 }, { 21150, 100.0, "c", 0 }, { 21071, 94.4, "f", 0 }, { 6361, 58.8, "f", { 271, 294, 295 } }, { 6358, 25.0, "f", { 271, 294, 295 } }, { 6359, 15.0, "f", { 271, 294, 295 } }, { 6307, 0.4, "c", { 271, 294, 295 } }, { 6352, 0.4, "c", { 271, 294, 295 } }, { 6354, 0.4, "c", { 271, 294, 295 } } },
   [1425] = { { 21150, 100.0, "c", 0 }, { 13755, 50.0, "f", { 307, 3317 } }, { 13756, 50.0, "f", { 307, 3317 } } },
-  [1434] = { { 21150, 100.0, "c", 0 }, { 6358, 94.4, "f", 0 }, { 6359, 94.4, "f", 0 }, { 13422, 94.4, "f", 0 }, { 21153, 94.4, "f", 0 }, { 6362, 55.2, "f", { 35, 43, 104, 117, 122, 302, 311, 1577, 1739, 3357 } }, { 13755, 50.0, "f", { 297 } }, { 13756, 50.0, "f", { 297 } }, { 4603, 20.0, "f", { 35, 43, 104, 117, 122, 302, 311, 1577, 1739, 3357 } }, { 6355, 0.4, "c", { 35, 43, 104, 117, 122, 302, 311, 1577, 1739, 3357 } }, { 6357, 0.4, "c", { 35, 43, 104, 117, 122, 302, 311, 1577, 1739, 3357 } } },
+  [1434] = { { 21150, 100.0, "c", 0 }, { 21153, 94.4, "f", 0 }, { 13755, 50.0, "f", { 297 } }, { 13756, 50.0, "f", { 297 } }, { 6355, 0.4, "c", { 35, 43, 104, 117, 122, 302, 311, 1577, 1739, 3357 } }, { 6357, 0.4, "c", { 35, 43, 104, 117, 122, 302, 311, 1577, 1739, 3357 } } },
   [1435] = { { 21150, 100.0, "c", 0 }, { 21228, 100.0, "c", 0 }, { 6362, 55.2, "f", { 1797, 2403 } }, { 4603, 20.0, "f", { 1797, 2403 } }, { 6358, 12.0, "f", { 1797, 2403 } }, { 6359, 12.0, "f", { 1797, 2403 } }, { 6355, 0.4, "c", { 1797, 2403 } }, { 6357, 0.4, "c", { 1797, 2403 } } },
   [1436] = { { 21150, 100.0, "c", 0 }, { 6361, 50.0, "f", { 2, 115 } }, { 6303, 33.5, "f", { 2, 115 } }, { 6358, 15.0, "f", { 2, 115 } }, { 6307, 0.5, "c", { 2, 115 } }, { 6351, 0.5, "c", { 2, 115 } }, { 6353, 0.5, "c", { 2, 115 } } },
   [1437] = { { 21150, 100.0, "c", 0 }, { 6361, 58.8, "f", { 150, 298, 299, 1039, 2104 } }, { 6358, 25.0, "f", { 150, 298, 299, 1039, 2104 } }, { 6359, 15.0, "f", { 150, 298, 299, 1039, 2104 } }, { 6307, 0.4, "c", { 150, 298, 299, 1039, 2104 } }, { 6352, 0.4, "c", { 150, 298, 299, 1039, 2104 } }, { 6354, 0.4, "c", { 150, 298, 299, 1039, 2104 } } },
@@ -98,8 +99,8 @@ ns.ZONE_FISH_SPOTS = {
 ns.SPOT_AREA_NAMES = { [2] = "Longshore", [35] = "Booty Bay", [43] = "Wild Shore", [104] = "The Vile Reef", [115] = "Westfall Lighthouse", [117] = "Grom'gol Base Camp", [122] = "Zuuldaia Ruins", [150] = "Menethil Harbor", [168] = "The North Coast", [169] = "Whispering Shore", [226] = "The Skittering Dark", [271] = "Southshore", [294] = "Eastern Strand", [295] = "Western Strand", [297] = "Jaguero Isle", [298] = "Baradin Bay", [299] = "Menethil Bay", [302] = "The Crystal Shore", [305] = "North Tide's Run", [306] = "South Tide's Run", [307] = "The Overlook Cliffs", [311] = "Ruins of Aboraz", [327] = "Faldir's Cove", [328] = "The Drowned Reef", [367] = "Sen'jin Village", [382] = "The Sludge Fen", [384] = "Dreadmist Peak", [386] = "The Forgotten Pools", [387] = "Lushwater Oasis", [388] = "The Stagnant Oasis", [414] = "The Zoram Strand", [443] = "Ruins of Mathystra", [445] = "Cliffspring Falls", [448] = "Grove of the Ancients", [454] = "Wildbend River", [456] = "Cliffspring River", [463] = "Cragpool Lake", [513] = "Theramore Isle", [516] = "Dustwallow Bay", [517] = "Tidefury Cove", [518] = "Dreadmurk Shore", [636] = "Blackwolf River", [702] = "Rut'theran Village", [814] = "Southfury River", [815] = "Southfury River", [1039] = "The Lost Fleet", [1108] = "The Forgotten Coast", [1112] = "Jademir Lake", [1116] = "Feathermoon Stronghold", [1117] = "Ruins of Solarsal", [1120] = "Sardor Isle", [1121] = "Isle of Dread", [1156] = "Southern Barrens", [1222] = "Hetaera's Clutch", [1226] = "Temple of Arkkoran", [1227] = "Bay of Storms", [1228] = "The Shattered Strand", [1229] = "Tower of Eldara", [1230] = "Jagged Reef", [1231] = "Southridge Beach", [1256] = "The Ruined Reaches", [1577] = "The Cape of Stranglethorn", [1701] = "Blackthorn Ridge", [1739] = "Bloodsail Compound", [1797] = "Stagalbog", [2077] = "Twilight Vale", [2079] = "Alcaz Island", [2104] = "Deepwater Tavern", [2324] = "The Veiled Sea", [2398] = "The Great Sea", [2403] = "The Forbidding Sea", [2405] = "Ethel Rethor", [2406] = "Ranazjar Isle", [2408] = "Shadowprey Village", [2979] = "Tor'kren Farm", [3140] = "Scalebeard's Cave", [3317] = "Revantusk Village", [3357] = "Yojamba Isle" }
 -- Recorded catches not used (too few catches, or one reporter only; build_fish.py RECORDED):
 --   [1436] only 14 catches (own 14, 20 needed): 6308 x8, 6289 x4, 6358 x2 (not in CMaNGOS) of 14
---   [1437] only 11 catches (own 11, 20 needed): 6361 x5 (not in CMaNGOS), 6358 x4 (not in CMaNGOS), 6359 x2 (not in CMaNGOS) of 11
+--   [1437] only 13 catches (own 11, shared 2 from 1 reporter, 20 needed): 6361 x6 (not in CMaNGOS), 6358 x5 (not in CMaNGOS), 6359 x2 (not in CMaNGOS) of 13
 --   [1453] caught once only, not in CMaNGOS: 6361 x1
---   [2548] only 2 catches (own 2, 20 needed): 4603 x2 (not in CMaNGOS) of 2
---   [1434] only 3 catches (own 0, shared 3 from 1 reporter, 20 needed): 4234 x2 (not in CMaNGOS), 21150 x1 (not in CMaNGOS) of 3
+--   [1434] caught once only, not in CMaNGOS: 6357 x1, 21150 x1, 21228 x1
 --   [1443] only 8 catches (own 0, shared 8 from 1 reporter, 20 needed): 6359 x3 (not in CMaNGOS), 6362 x3 (not in CMaNGOS), 6358 x1 (not in CMaNGOS), 21150 x1 (not in CMaNGOS) of 8
+--   [1446] only 4 catches (own 4, 20 needed): 4603 x3, 13754 x1 of 4
