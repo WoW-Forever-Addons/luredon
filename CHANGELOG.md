@@ -1,5 +1,9 @@
 # Changes
 
+## 1.9.2
+
+- **Fish lists:** updated with our players' latest catches.
+
 ## 1.9.1
 
 - **Fish lists:** a zone of WoW Forever now has its own list of what you catch there, from our players' catches.
