@@ -11,7 +11,7 @@
 -- schools (pools) and parts of a zone with their own fish are in ns.ZONE_FISH_SPOTS at the end;
 -- recorded catches may include pool catches.
 local _, ns = ...
-ns.ZONE_FISH_DATE = "2026-12-01"
+ns.ZONE_FISH_DATE = "2026-12-05"
 ns.ZONE_FISH = {
   [1411] = { { 6303, 98.0, "f" }, { 6356, 2.0, "c" } },
   [1412] = { { 6291, 59.4, "f" }, { 6289, 40.4, "f" }, { 6643, 0.2, "c" } },
@@ -37,14 +37,14 @@ ns.ZONE_FISH = {
   [1457] = { { 6289, 50.8, "f" }, { 6308, 30.5, "f" }, { 6291, 18.3, "f" }, { 6645, 0.3, "c" } },
   [1458] = { { 6289, 48.3, "f" }, { 6299, 18.1, "f" }, { 6308, 18.1, "f" }, { 6291, 15.1, "f" }, { 6645, 0.4, "c" } },
   [2521] = { { 6291, 53.6, "f" }, { 6289, 46.4, "f" } },  -- Zephras Isle: own catches 2026-10-09 (70 catches in 75 casts)
-  [2548] = { { 6362, 24.0, "f" }, { 13422, 20.0, "f" }, { 4304, 16.0, "f" }, { 4603, 12.0, "f" }, { 6358, 8.0, "f" }, { 8170, 8.0, "f" }, { 21228, 8.0, "c" }, { 6359, 4.0, "f" } },  -- recorded catches, 25 (own 10, shared 15 from 1 reporter), 2026-12-03
+  [2548] = { { 13422, 61.0, "f" }, { 6362, 10.2, "f" }, { 4304, 6.8, "f" }, { 4603, 6.8, "f" }, { 6358, 3.4, "f" }, { 6359, 3.4, "f" }, { 8170, 3.4, "f" }, { 21228, 3.4, "c" }, { 6355, 1.7, "c" } },  -- recorded catches, 59 (own 10, shared 49 from 1 reporter), 2026-12-05
 }
 -- (2026-10-09) Lists above that come from own or shared catches, not CMaNGOS (the addon says so).
 ns.ZONE_FISH_OWN = { [2521] = true, [2548] = true }
 -- Zones above level 30 (Forever has not opened them yet): the same CMaNGOS data. Used only where
 -- ns.ZONE_FISH has no list, and shown as "classic data, not confirmed for Forever" until a catch
 -- confirms it.
-ns.ZONE_FISH_CLASSIC_DATE = "2026-12-01"
+ns.ZONE_FISH_CLASSIC_DATE = "2026-12-05"
 ns.ZONE_FISH_CLASSIC = {
   [1416] = { { 8365, 59.2, "f" }, { 6308, 40.5, "f" }, { 8366, 0.3, "c" } },
   [1417] = { { 8365, 59.2, "f" }, { 6308, 40.5, "f" }, { 8366, 0.3, "c" } },

@@ -1,5 +1,9 @@
 # Changes
 
+## 1.9.3
+
+- **Fish lists:** updated with our players' latest catches.
+
 ## 1.9.2
 
 - **Fish lists:** updated with our players' latest catches.
