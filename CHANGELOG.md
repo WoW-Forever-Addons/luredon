@@ -1,5 +1,10 @@
 # Changes
 
+## 1.9.4
+
+- **Fish lists:** updated with our players' latest catches and All The Things of 7 December.
+- **Shared Don library:** updated to the current version of the Don addons (number fields in the options, tidier option pages).
+
 ## 1.9.3
 
 - **Fish lists:** updated with our players' latest catches.
