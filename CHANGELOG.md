@@ -1,5 +1,9 @@
 # Changes
 
+## 1.9.6
+
+- **Fish lists:** updated with our players' latest catches and All The Things of 12 December.
+
 ## 1.9.5
 
 - **Fish lists:** updated with our players' latest catches and All The Things of 9 December.

@@ -37,7 +37,7 @@ ns.ZONE_FISH = {
   [1457] = { { 6289, 50.8, "f" }, { 6308, 30.5, "f" }, { 6291, 18.3, "f" }, { 6645, 0.3, "c" } },
   [1458] = { { 6289, 48.3, "f" }, { 6299, 18.1, "f" }, { 6308, 18.1, "f" }, { 6291, 15.1, "f" }, { 6645, 0.4, "c" } },
   [2521] = { { 6291, 53.6, "f" }, { 6289, 46.4, "f" } },  -- Zephras Isle: own catches 2026-10-09 (70 catches in 75 casts)
-  [2548] = { { 13422, 61.0, "f" }, { 6362, 10.2, "f" }, { 4304, 6.8, "f" }, { 4603, 6.8, "f" }, { 6358, 3.4, "f" }, { 6359, 3.4, "f" }, { 8170, 3.4, "f" }, { 21228, 3.4, "c" }, { 6355, 1.7, "c" } },  -- recorded catches, 59 (own 10, shared 49 from 1 reporter), 2026-12-09
+  [2548] = { { 13422, 61.0, "f" }, { 6362, 10.2, "f" }, { 4304, 6.8, "f" }, { 4603, 6.8, "f" }, { 6358, 3.4, "f" }, { 6359, 3.4, "f" }, { 8170, 3.4, "f" }, { 21228, 3.4, "c" }, { 6355, 1.7, "c" } },  -- recorded catches, 59 (own 10, shared 49 from 1 reporter), 2026-12-12
 }
 -- (2026-10-09) Lists above that come from own or shared catches, not CMaNGOS (the addon says so).
 ns.ZONE_FISH_OWN = { [2521] = true, [2548] = true }
@@ -103,4 +103,5 @@ ns.SPOT_AREA_NAMES = { [2] = "Longshore", [35] = "Booty Bay", [43] = "Wild Shore
 --   [1453] caught once only, not in CMaNGOS: 6361 x1
 --   [1434] caught once only, not in CMaNGOS: 6357 x1, 21150 x1, 21228 x1
 --   [1443] only 8 catches (own 0, shared 8 from 1 reporter, 20 needed): 6359 x3 (not in CMaNGOS), 6362 x3 (not in CMaNGOS), 6358 x1 (not in CMaNGOS), 21150 x1 (not in CMaNGOS) of 8
+--   [1444] caught once only, not in CMaNGOS: 4603 x1, 6359 x1
 --   [1446] only 4 catches (own 4, 20 needed): 4603 x3, 13754 x1 of 4
