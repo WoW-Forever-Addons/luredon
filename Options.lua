@@ -115,6 +115,8 @@ local PAGES = {
       if ns.BookReset then ns.BookReset() end
       if ns.ApplyPanelLook then ns.ApplyPanelLook() end
     end }),
+    -- (01.01.2027) the note at the start of the game when a newer version is out (DonCore Settings 9, module Version)
+    ns.VersionOption({ addon = "Luredon" }),
     -- (04.11.2026, Era-Test) the minimap button's switch, DonCore's item in the game's language (MinimapButton.lua)
     ns.MinimapOption(),
     -- 1.15: same place as in the other addons (DESIGN.md); the start page keeps its tool.

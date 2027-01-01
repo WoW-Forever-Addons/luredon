@@ -1,5 +1,9 @@
 # Changes
 
+## 1.9.10
+
+- **Note about a newer version:** at the start of the game one line in the chat tells you when another player has a newer version of Luredon. A switch in the options turns it off.
+
 ## 1.9.9
 
 - **Fish lists:** updated with our players' latest catches (Darkshore) and All The Things of 29 December.
